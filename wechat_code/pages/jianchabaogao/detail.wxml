@@ -1,0 +1,96 @@
+<view class="detail-container">
+<view class="content"   bind:tap="authTap">
+
+
+
+
+
+
+
+
+
+<view class="detail-box">
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">项目名称：</view>
+<view class="detail-item-text">{{detailList.xiangmumingcheng}}</view>
+</view>
+<view class="detail-item-box" >
+<view class="detail-item-label">检查类型：</view>
+<view class="detail-item-text">{{detailList.jianchaleixing}}</view>
+</view>
+    <!-- ${column.loginUser}, yonghuzhanghao,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">用户账号：</view>
+<view class="detail-item-text">{{detailList.yonghuzhanghao}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, yonghuxingming,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">用户姓名：</view>
+<view class="detail-item-text">{{detailList.yonghuxingming}}</view>
+</view>
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">报告时间：</view>
+<view class="detail-item-text">{{detailList.addtime}}</view>
+</view>
+    <!-- ${column.loginUser}, yishengzhanghao,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">医生账号：</view>
+<view class="detail-item-text">{{detailList.yishengzhanghao}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, yishengxingming,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">医生姓名：</view>
+<view class="detail-item-text">{{detailList.yishengxingming}}</view>
+</view>
+
+
+
+
+
+
+<view class="detail-item-box">
+<view class="detail-item-label">报告简介</view>
+<view class="detail-item-text">{{detailList.baogaojianjie}}</view>
+</view>
+
+
+
+<view class="textarea-box">
+<view class="textarea-label">报告详情</view>
+<view class="textarea-text">
+    <rich-text nodes="{{detailList.baogaoxiangqing}}"></rich-text>
+</view>
+</view>
+
+
+
+
+
+
+</view>
+
+
+
+
+
+
+
+
+<view class="operate-box">
+
+
+    
+
+
+</view>
+
+</view>
+</view>

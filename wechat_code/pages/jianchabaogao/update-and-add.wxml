@@ -1,0 +1,104 @@
+
+<view class="update-container">
+ <view class="content">
+     <view class="form-box">
+    <view class="item-box">
+        <view class="item-label">项目名称</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.xiangmumingcheng==true}}"  placeholder="项目名称" model:value="{{xiangmumingcheng}}" />
+    </view>
+
+    <view class="item-box">
+        <view class="item-label">检查类型</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.jianchaleixing==true}}"  placeholder="检查类型" model:value="{{jianchaleixing}}" />
+    </view>
+
+    <view class="item-box">
+        <view class="item-label">用户账号</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.yonghuzhanghao==true}}"  placeholder="用户账号" model:value="{{yonghuzhanghao}}" />
+    </view>
+
+    <view class="item-box">
+        <view class="item-label">用户姓名</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.yonghuxingming==true}}"  placeholder="用户姓名" model:value="{{yonghuxingming}}" />
+    </view>
+
+    <com-edit></com-edit>
+    <view class="item-box"  >
+        <view class="item-label">报告时间</view>
+        <view class="down-item-picker"  bindtap="onbaogaoshijianTap">
+            <view class="down-item-picker-text">         {{baogaoshijian}}</view>
+        </view>
+    </view>
+    <com-date isShowPicker="{{showbaogaoshijian}}" bind:dateHandler="baogaoshijianTap"></com-date>
+    <view class="item-box">
+        <view class="item-label">医生账号</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.yishengzhanghao==true}}"  placeholder="医生账号" model:value="{{yishengzhanghao}}" />
+    </view>
+
+    <view class="item-box">
+        <view class="item-label">医生姓名</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.yishengxingming==true}}"  placeholder="医生姓名" model:value="{{yishengxingming}}" />
+    </view>
+
+<view class="item-box"  >
+    <view class="item-label">报告简介</view>
+
+    <textarea model:value="{{baogaojianjie}}" placeholder="报告简介"     data-info="{{baogaojianjie}}" maxlength="300" id="baogaojianjie"></textarea>
+</view>
+
+     </view>
+
+
+     <view class="btn-box">
+
+
+
+  <button     class="submit-btn" bindtap="submit">提交</button>
+     </view>
+
+
+    </view>
+
+</view>

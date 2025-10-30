@@ -1,0 +1,79 @@
+<view class="detail-container">
+<view class="content"   bind:tap="authTap">
+
+
+
+
+
+
+<view class="detail-box">
+
+
+    <!-- ${column.loginUser}, yonghuzhanghao,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">用户账号：</view>
+<view class="detail-item-text">{{detailList.yonghuzhanghao}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, yonghuxingming,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">用户姓名：</view>
+<view class="detail-item-text">{{detailList.yonghuxingming}}</view>
+</view>
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">计划名称：</view>
+<view class="detail-item-text">{{detailList.jihuamingcheng}}</view>
+</view>
+    <!-- ${column.loginUser}, kaishishijian,日-->
+<view class="detail-item-box" >
+<view class="detail-item-label">开始时间：</view>
+<view class="detail-item-text">{{detailList.kaishishijian}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, jieshushijian,日-->
+<view class="detail-item-box" >
+<view class="detail-item-label">结束时间：</view>
+<view class="detail-item-text">{{detailList.jieshushijian}}</view>
+</view>
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">打卡时间：</view>
+<view class="detail-item-text">{{detailList.addtime}}</view>
+</view>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</view>
+
+
+
+
+
+
+
+
+<view class="operate-box">
+
+
+    
+
+
+</view>
+
+</view>
+</view>

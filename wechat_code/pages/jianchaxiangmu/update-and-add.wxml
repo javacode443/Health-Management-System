@@ -1,0 +1,109 @@
+
+<view class="update-container">
+ <view class="content">
+     <view class="form-box">
+    <view class="item-box">
+        <view class="item-label">项目名称</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.xiangmumingcheng==true}}"  placeholder="项目名称" model:value="{{xiangmumingcheng}}" />
+    </view>
+
+<view class="item-box">
+    <view class="item-label" >检查类型</view>
+    <picker   class="down-item-picker"     bindchange="jianchaleixingChange" value="{{jianchaleixingIndex}}"  range="{{jianchaleixingList}}">
+                <view class="down-item-picker-text">
+                    {{jianchaleixingIndex||jianchaleixingIndex==0?jianchaleixingList[jianchaleixingIndex]:"请选择检查类型"}}
+                </view>
+    </picker>
+</view>
+<view class="item-box"    bindtap="uploadtupian">
+    <view   class="item-label">图片</view>
+    <image  src="{{tupianPath?tupianPath:imgIcon}}" mode="aspectFill"  class="item-img"></image>
+</view>
+    <view class="item-box">
+        <view class="item-label">检查价格</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.jianchajiage==true}}"  placeholder="检查价格" model:value="{{jianchajiage}}" />
+    </view>
+
+    <view class="item-box">
+        <view class="item-label">收藏数量</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.storeupnum==true}}"  placeholder="收藏数量" model:value="{{storeupnum}}" />
+    </view>
+
+    <view class="item-box">
+        <view class="item-label">可约时间</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.keyueshijian==true}}"  placeholder="可约时间" model:value="{{keyueshijian}}" />
+    </view>
+
+    <com-edit></com-edit>
+    <view class="item-box">
+        <view class="item-label">医生账号</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.yishengzhanghao==true}}"  placeholder="医生账号" model:value="{{yishengzhanghao}}" />
+    </view>
+
+    <view class="item-box">
+        <view class="item-label">医生姓名</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.yishengxingming==true}}"  placeholder="医生姓名" model:value="{{yishengxingming}}" />
+    </view>
+
+<view class="item-box"  >
+    <view class="item-label">注意事项</view>
+
+    <textarea model:value="{{zhuyishixiang}}" placeholder="注意事项"     data-info="{{zhuyishixiang}}" maxlength="300" id="zhuyishixiang"></textarea>
+</view>
+
+     </view>
+
+
+     <view class="btn-box">
+
+
+
+  <button     class="submit-btn" bindtap="submit">提交</button>
+     </view>
+
+
+    </view>
+
+</view>

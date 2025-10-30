@@ -1,0 +1,64 @@
+
+<view class="update-container">
+ <view class="content">
+     <view class="form-box">
+<view class="item-box">
+    <view class="item-label" >医生账号</view>
+    <picker   class="down-item-picker"     bindchange="yishengzhanghaoChange" value="{{yishengzhanghaoIndex}}"  range="{{yishengzhanghaoList}}">
+                <view class="down-item-picker-text">
+                    {{yishengzhanghaoIndex||yishengzhanghaoIndex==0?yishengzhanghaoList[yishengzhanghaoIndex]:"请选择医生账号"}}
+                </view>
+    </picker>
+</view>
+    <view class="item-box">
+        <!-- 随 -->
+
+        <view class="item-label">医生姓名</view>
+        <input  class="item-input" type="text"   placeholder="医生姓名" model:value="{{yishengxingming}}" />
+    </view>
+    <com-edit></com-edit>
+    <view class="item-box"  >
+        <view class="item-label">咨询时间</view>
+        <view class="down-item-picker"  bindtap="onzixunshijianTap">
+            <view class="down-item-picker-text">         {{zixunshijian}}</view>
+        </view>
+    </view>
+    <com-date isShowPicker="{{showzixunshijian}}" bind:dateHandler="zixunshijianTap"></com-date>
+    <view class="item-box">
+        <view class="item-label">用户账号</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.yonghuzhanghao==true}}"  placeholder="用户账号" model:value="{{yonghuzhanghao}}" />
+    </view>
+
+    <view class="item-box">
+        <view class="item-label">用户姓名</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.yonghuxingming==true}}"  placeholder="用户姓名" model:value="{{yonghuxingming}}" />
+    </view>
+
+     </view>
+
+
+     <view class="btn-box">
+
+
+
+  <button     class="submit-btn" bindtap="submit">提交</button>
+     </view>
+
+
+    </view>
+
+</view>

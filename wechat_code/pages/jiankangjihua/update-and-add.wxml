@@ -1,0 +1,75 @@
+
+<view class="update-container">
+ <view class="content">
+     <view class="form-box">
+    <view class="item-box">
+        <view class="item-label">用户账号</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.yonghuzhanghao==true}}"  placeholder="用户账号" model:value="{{yonghuzhanghao}}" />
+    </view>
+
+    <view class="item-box">
+        <view class="item-label">用户姓名</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.yonghuxingming==true}}"  placeholder="用户姓名" model:value="{{yonghuxingming}}" />
+    </view>
+
+    <view class="item-box">
+        <view class="item-label">计划名称</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.jihuamingcheng==true}}"  placeholder="计划名称" model:value="{{jihuamingcheng}}" />
+    </view>
+
+    <view class="item-box">
+        <view class="item-label">开始时间</view>
+        <picker   class="down-item-picker"    mode="date" value="{{kaishishijian}}"  bindchange="kaishishijianChange" >
+            <view class="down-item-picker-text">  {{kaishishijian}}</view>
+        </picker>
+    </view>
+
+    <view class="item-box">
+        <view class="item-label">结束时间</view>
+        <picker   class="down-item-picker"    mode="date" value="{{jieshushijian}}"  bindchange="jieshushijianChange" >
+            <view class="down-item-picker-text">  {{jieshushijian}}</view>
+        </picker>
+    </view>
+
+    <com-edit></com-edit>
+<view class="item-box"  >
+    <view class="item-label">计划简介</view>
+
+    <textarea model:value="{{jihuajianjie}}" placeholder="计划简介"     data-info="{{jihuajianjie}}" maxlength="300" id="jihuajianjie"></textarea>
+</view>
+
+     </view>
+
+
+     <view class="btn-box">
+
+
+
+  <button     class="submit-btn" bindtap="submit">提交</button>
+     </view>
+
+
+    </view>
+
+</view>
